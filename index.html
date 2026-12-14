@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d1b"><meta name="description" content="منصة عربية لتعلّم البرمجة عبر الدروس والتحديات.">
+  <title>منصة البرمجة | تعلّم بالتطبيق</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand brand-plain"><span><b>منصة البرمجة</b><small>تعلّم بالتطبيق</small></span></div>
+    <div class="side-label">القائمة</div>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <button class="nav-item active" data-view="home"><span>⌂</span> الرئيسية</button>
+      <button class="nav-item" data-view="learn"><span>▤</span> تعلّم اللغات</button>
+      <button class="nav-item" data-view="quiz"><span>✦</span> التحديات</button>
+      <button class="nav-item" data-view="shop"><span>♙</span> متجر الشخصيات</button>
+      <button class="nav-item" data-view="profile"><span>◉</span> ملفي وإنجازاتي</button>
+      <button class="nav-item" data-view="sponsor"><span>MG</span> مجتمع MG Code</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-card"><span class="mini-icon">XP</span><div><b id="sideLevel">المستوى 1</b><small id="sideXp">0 XP</small></div></div><div class="sidebar-foot">تعلّم شيئًا جديدًا كل يوم</div></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="فتح القائمة">☰</button><div class="breadcrumb"><span>منصة البرمجة</span><i>/</i><b id="pageTitle">الرئيسية</b></div><div class="top-actions"><span class="streak-pill">سلسلة <b id="topStreak">0</b><span>يوم</span></span><span class="xp-pill">XP <b id="topXp">0</b></span></div></header>
+    <div class="content" id="content"></div>
+    <footer class="footer">تقدّمك محفوظ على هذا الجهاز</footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
+
